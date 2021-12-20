@@ -12,15 +12,7 @@
 | 拖动时目标位置的背景色 | activityBar.dropBackground | dark-idegrey-5
 #43484D | light-idegrey-5
 #E0E0E0 |
-| 拖动项的阴影 | activityBar.dropShadow | 
-- 0px 1px 2px -2px rgba(0,0,0,0.48)
-- 0 3px 6px 0px rgba(0,0,0,0.36)
-- 0 5px 12px 4px rgba(0,0,0,0.27)
- | 
-- 0px 1px 2px -2px rgba(0,0,0,0.16)
-- 0 3px 6px 0px rgba(0,0,0,0.12)
-- 0 5px 12px 4px rgba(0,0,0,0.09)
- |
+| 拖动项的阴影 | activityBar.dropShadow | 1. 0px 1px 2px -2px rgba(0,0,0,0.48) <br> 2. 0 3px 6px 0px rgba(0,0,0,0.36) <br> 3. 0 5px 12px 4px rgba(0,0,0,0.27) | 1. 0px 1px 2px -2px rgba(0,0,0,0.16) <br> 2. 0 3px 6px 0px rgba(0,0,0,0.12) <br> 3. 0 5px 12px 4px rgba(0,0,0,0.09) |
 | 活动栏失效时的前景色 | activityBar.disableForeground | dark-idegrey-6
 #5F656B | light-idegrey-6
 #CCCCCC |
@@ -39,6 +31,7 @@
 | 活动栏中徽标的背景色 | activityBarBadge.background | dark-ideblue-6
 #167CDB | light-ideblue-6
 #1785EB |
+
 
 
 ### 图例
