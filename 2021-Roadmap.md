@@ -46,7 +46,7 @@ P0 优先级为2021年一定实现功能需求、P1、P2、P3优先级依次递�
   - [x] 优化 Electron 框架下窗口退出流程
   - [x] 🏃 [P0] 优化全局快捷键的匹配精准度，让局部的ContextKey识别更准确
   - [ ] [P1] 全局 Dispose 副作用清理
-  - [ ] ~~[P2] ~~~~模块导出内容清理~~
+  - [ ] ~~[P2] 模块导出内容清理~~
 
 ### 重构
 
@@ -55,14 +55,13 @@ P0 优先级为2021年一定实现功能需求、P1、P2、P3优先级依次递�
 - [ ] 🚀 [P2] DiffEditor CodeEditor :resource 和 documentModel 之间的抽象层
 - [x] 💪 [P1] 重构 Electron Headerbar，支持Windows下自定义应用图标展示
 - [x]  [P0] SCM Tree 优化升级
-- [x] 适配 1.44.2+ 版本 Git 插件
-- [x] 优化 `Tree / List` 性能
-- [x] 功能文档：[[SCM Tree 更新]](https://yuque.antfin.com/ide-framework/integration/features#PqEvw)
+  - [x] 适配 1.44.2+ 版本 Git 插件
+  - [x] 优化 `Tree / List` 性能
 
 ### 最佳实践
 
-- [ ] 🚀  ~~[P2] 支持使用~~~~用 Rax 写 Tree Provider/Tree Decoration，简化写法~~
-- [x] 🚀  [P2] Electron 本地客户端命令行的最佳实现
+- [ ] 🚀 ~~[P2] 支持使用 Rax 写 Tree Provider/Tree Decoration，简化写法~~
+- [x] 🚀 [P2] Electron 本地客户端命令行的最佳实现
 
 ### 文档
 
