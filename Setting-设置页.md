@@ -1,5 +1,5 @@
 ### 导航菜单
-| **描述** | **token 项** | **dark 变量值** | **light 变量值** | 
+| **描述** | **token 项** | **dark 变量值** | **light 变量值** | |
 | --- | --- | --- | --- | --- |
 | 菜单列表激活项前景色 | list.activeSelectionForeground | dark-idegrey-10
 #FFFFFF | light-idegrey-1
