@@ -12,10 +12,8 @@
 | tab底部分割线 | kt.tab.borderDown | opacity(dark-idegrey-6,25)
 #5F656B40 | opacity(light-idegrey-6,25)
 #CCCCCC40 |
-| 徽标的前景色 | badge.foreground | dark-idegrey-9 | light-idegrey-9
- |
-| 徽标的背景色 | badge.background | opacity(white,25)
- | opacity(black,12) |
+| 徽标的前景色 | badge.foreground | dark-idegrey-9 | light-idegrey-9|
+| 徽标的背景色 | badge.background | opacity(white,25)| opacity(black,12) |
 
 
 
