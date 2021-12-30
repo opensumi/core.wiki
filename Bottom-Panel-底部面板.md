@@ -109,7 +109,7 @@
 
 
 
-### 终端 [@木农(shiqi.wsq)](/shiqi.wsq)
+### 终端
 | **描述** | **token 项** | **dark 变量值** | **light 变量值** |
 | --- | --- | --- | --- |
 | 集成终端的默认前景色 | terminal.foreground | dark-idegrey-9
