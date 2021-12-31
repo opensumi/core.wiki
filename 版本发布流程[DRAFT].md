@@ -1,8 +1,8 @@
 基于 GitHub Action 提供的自动化服务，简化发布流程及成本。基本上包含四种版本发布流程
 
 - 用于 Pull Request 的测试版本，在 Pull Request 中评论 `/publish` 后自动发布，权限要求为仓库 `OWNER` 或 `MEMBER`，发布 npm tag 为 alpha
-- 用于正式版本发布前的验证版本(Pre-release)，由 `MEMBER` 或 `OWNSER` 根据 `Pre-release` issue 模板创建，后续可以在 issue 中评论 `/pre-release` 发布，发布 npm tag 为 next
-- 用于正式版本发布，由 `MEMBER` 或 `OWNSER` 根据 `Pre-release` issue 模板创建，在 issue 中评论 `/release` 后发布，发布 npm tag 为 latest
+- 用于正式版本发布前的验证版本(Pre-release)，由 `MEMBER` 或 `OWNER` 根据 `Pre-release` issue 模板创建，后续可以在 issue 中评论 `/pre-release` 发布，发布 npm tag 为 next
+- 用于正式版本发布，由 `MEMBER` 或 `OWNER` 根据 `Pre-release` issue 模板创建，在 issue 中评论 `/release` 后发布，发布 npm tag 为 latest
 - hotfix 版本发布，签出对应 release 版本分支，名为 `vx.x`，在 release 分支提交 Pull Request // TODO
 
 ## 详细流程
