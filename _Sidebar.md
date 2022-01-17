@@ -1,6 +1,6 @@
 **Project Management**
   * [[2021 Roadmap]]
-  * [[版本发布流程[DRAFT]]]
+  * [[版本发布流程\[DRAFT\]]]
 
 **Color Tokens & Themes**
 * [[主题色板]]
