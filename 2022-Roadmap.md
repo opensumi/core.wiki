@@ -7,8 +7,6 @@ P0 优先级为2021年一定实现功能需求、P1、P2、P3优先级依次递�
 | 🏃 | 该项目已经正在进行 |
 | 💪 | 强目标，一定会实现的目标 |
 | 🚀 | 探索性目标，作为探索选项，不一定会在今年内实现 |
-|- [ ]| 待完成目标 |
-|- [x]| 已完成的目标 |
 
 ## VS Code 标准 API 适配
 
@@ -60,6 +58,6 @@ P0 优先级为2021年一定实现功能需求、P1、P2、P3优先级依次递�
 ## 探索性功能
 
 - [ ] 🚀 插件视图扩展能力采用新的新沙盒模式。 @Aaaaash
-~~ - [ ] 🚀 尝试兼容 Github Copilot 插件 @Aaaaash。 @hacke2 ~~
+- [ ] ~~🚀 尝试兼容 Github Copilot 插件 @Aaaaash。 @hacke2~~
 - [ ] 🚀 支持通过 Node Worker 创建插件进程获取更好的性能，例如 [microsoft/vscode#135774](https://github.com/microsoft/vscode/pull/135774) @Aaaaash 
 - [ ] 🚀 支持 Welcome API @Aaaaash
