@@ -3,7 +3,7 @@
 
 ## 部分模块导出结构调整
 
-> 自 v2.17.0 版本起，见 [#551](https://github.com/opensumi/core/pull/639)
+> 自 v2.17.0 版本起，见 [#639](https://github.com/opensumi/core/pull/639)
 
 部分模块，如 `ExtensionModule`, `ProcessModule`, `ExpressFileServerModule`, `SearchModule` 不再导出 node 层内容，集成方需要进行修改，将下面的引入结构：
 
