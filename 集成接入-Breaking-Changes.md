@@ -1,12 +1,4 @@
-> 本文档记录自 `v2.14.0` 版本开始后续的部分集成方升级中可能遇到的一些 BK 问题。
-
-
-## electron 端无法建立 ExtHost 的连接
-
-> v2.16 修改了 electron 下使用的连接后端的函数名
-
-请保持你的 preload.js 与 @opensumi/ide-core-electron-main/browser-preload/index.js 文件同步。
-比如在你的 preload.js 中 require 该文件即可。
+本文档记录自 `v2.14.0` 版本开始后续的部分集成方升级中可能遇到的一些 BK 问题。
 
 ## 部分模块导出结构调整
 
@@ -29,6 +21,13 @@ import { ProcessModule } from '@opensumi/ide-process/lib/node';
 import { ExpressFileServerModule } from '@opensumi/ide-express-file-server/lib/node';
 import { SearchModule } from '@opensumi/ide-search/lib/node';
 ```
+
+## Electron 端无法建立 ExtHost 的连接
+
+> 自 v2.16.0 版本起，见 [#616](https://github.com/opensumi/core/pull/616)
+
+该版本中修改了 Electron 下使用的连接后端的函数名, 请保持你的 preload.js 与 @opensumi/ide-core-electron-main/browser-preload/index.js 文件同步。
+比如在你的 preload.js 中 require 该文件即可。
 
 ## Connection 模块中不再默认导出 `createSocketConnection` 方法
 
