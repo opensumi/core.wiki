@@ -29,6 +29,13 @@ import { SearchModule } from '@opensumi/ide-search/lib/node';
 该版本中修改了 Electron 下使用的连接后端的函数名, 请保持你的 preload.js 与 @opensumi/ide-core-electron-main/browser-preload/index.js 文件同步。
 比如在你的 preload.js 中 require 该文件即可。
 
+修改 `browser/app.tsx`:
+```diff
+- const netConnection = await window.createRPCNetConnection();
+- app.start(mainDom, 'electron', createSocketConnection(netConnection));
++ app.start(mainDom, 'electron', electronEnv.getSocketConnection());
+```
+
 ## Connection 模块中不再默认导出 `createSocketConnection` 方法
 
 > 自 v2.15.0 版本起，见 [#551](https://github.com/opensumi/core/pull/551)
