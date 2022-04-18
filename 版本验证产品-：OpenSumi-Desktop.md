@@ -9,7 +9,24 @@
 <img width="1032" alt="image" src="https://user-images.githubusercontent.com/13938334/163799887-b81e1689-e5c3-43ab-b6af-235fb2bc2c4f.png">
 
 
-## 打开 OpenSumi Desktop 的仓库
+## 自动构建
+
+打开：https://github.com/opensumi/ide-electron/actions/workflows/pack-for-test.yml
+
+点击 Run Workflows, 然后输入相应参数即可。
+
+<img width="389" alt="image" src="https://user-images.githubusercontent.com/13938334/163807281-d2ae6a18-8041-4e05-9090-27f5e340107a.png">
+
+随后就等待构建完成即可。
+
+随后在 Workflow 详情中下载产物即可。
+
+<img width="1500" alt="image" src="https://user-images.githubusercontent.com/13938334/163807372-6657f48d-f1ca-43f1-a714-9d4833dfcf43.png">
+
+
+## 手动构建
+
+### 打开 OpenSumi Desktop 的仓库
 
 OpenSumi Desktop 的链接为：https://github.com/opensumi/ide-electron
 
