@@ -2,7 +2,7 @@
 
 首先找到测试版本的 Pre Release 的 issue，比如：
 
-- https://github.com/opensumi/core/issues/813
+- [🤖 OpenSumi Pre-Release 2.16.11-next](https://github.com/opensumi/core/issues/813)
 
 评论中会有最新版本：
 
