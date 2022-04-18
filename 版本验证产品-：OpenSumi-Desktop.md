@@ -21,7 +21,7 @@ git clone git@github.com:opensumi/ide-electron.git
 
 修改 `product.json` 中的 `sumiVersion` 为刚才获取到的最新的版本。
 
-```
+```sh
 node ./scripts/apply-product.js
 yarn
 yarn download-extension
@@ -38,7 +38,7 @@ yarn pack:arm64
 
 修改 `product.json` 中的 `sumiVersion` 为刚才获取到的最新的版本。
 
-```
+```sh
 node ./scripts/apply-product.js
 yarn
 yarn download-extension
