@@ -1,0 +1,37 @@
+## 获取需要测试的 Sumi 版本
+
+首先找到测试版本的 Pre Release 的 issue，比如：
+
+- https://github.com/opensumi/core/issues/813
+
+评论中会有最新版本：
+
+<img width="1032" alt="image" src="https://user-images.githubusercontent.com/13938334/163799887-b81e1689-e5c3-43ab-b6af-235fb2bc2c4f.png">
+
+
+## 打开 OpenSumi Desktop 的仓库
+
+OpenSumi Desktop 的链接为：https://github.com/opensumi/ide-electron
+
+Clone 到本地后修改 `product.json` 中的 `sumiVersion` 为最新的版本。
+
+```
+git clone git@github.com:opensumi/ide-electron.git
+```
+
+修改 `product.json` 中的 `sumiVersion` 为刚才获取到的最新的版本。
+
+然后执行 `yarn pack:arm64` 或者 `yarn pack:x64` 即可打包 dmg。
+打包出的内容位于 `x64` 或者 `arm64` 的文件夹中。
+
+### 不打包直接打开
+
+修改 `product.json` 中的 `sumiVersion` 为刚才获取到的最新的版本。
+
+```
+node ./scripts/apply-product.js
+yarn
+yarn start
+```
+
+
