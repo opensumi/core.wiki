@@ -21,7 +21,17 @@ git clone git@github.com:opensumi/ide-electron.git
 
 修改 `product.json` 中的 `sumiVersion` 为刚才获取到的最新的版本。
 
-然后执行 `yarn pack:arm64` 或者 `yarn pack:x64` 即可打包 dmg。
+```
+node ./scripts/apply-product.js
+yarn
+yarn download-extension
+yarn pack:arm64
+# yarn pack:x64
+```
+
+注意，下载插件时可能需要翻越防火墙。
+
+
 打包出的内容位于 `out-x64` 或者 `out-arm64` 的文件夹中。
 
 ### 不打包直接打开
@@ -31,6 +41,7 @@ git clone git@github.com:opensumi/ide-electron.git
 ```
 node ./scripts/apply-product.js
 yarn
+yarn download-extension
 yarn start
 ```
 
