@@ -2,7 +2,7 @@
 
 ## 新增 `@opensumi/ide-utils` 模块，部分工具方法引入方式调整
 
-> 自 v2.17.0 版本起，见 [#784](https://github.com/opensumi/core/pull/784)
+> 自 v2.18.0 版本起，见 [#784](https://github.com/opensumi/core/pull/784)
 
 由于 opensumi 中的工具方法存在较多的重复性，该版本我们对 utils 相关的代码进行了归纳整理，移除了大部分非必要方法，抽取出了 `@opensumi/ide-utils` 模块，开发者依旧可以从 `@opensumi/ide-core-common`， `@opensumi/ide-core-browser`， `@opensumi/ide-core-node` 中引入相应的工具方法。同时使用上有下列变化：
 
