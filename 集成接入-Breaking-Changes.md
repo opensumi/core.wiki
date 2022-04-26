@@ -34,7 +34,7 @@ const { Path } = path;
 3. 自定义的节点需要保证 `name` 的值在同一层级下的唯一性，默认会使用唯一的 id 作为 `name`，如果有根据路径查找节点的需求需要自定义节点 path 的生成路径（以文件树为例子，为了保证节点路径可索引及唯一性，可以使用 uri 作为节点 name 的值）, 大部分场景下，尽量以 `displayName` 作为渲染的内容是最稳妥的做法
 4. 如果需要创建默认展开的树节点，支持如下两种方式：
 
-a. 通过设置节点 `expanded = true` 的方式，这种方式设置后节点将不能被折叠，伪代码如下：
+[1] 通过设置节点 `expanded = true` 的方式，这种方式设置后节点将不能被折叠，伪代码如下：
 
 ```ts
 Class DemoTreeNode extends TreeNode {
@@ -47,7 +47,7 @@ Class DemoTreeNode extends TreeNode {
 }
 ```
 
-b. 通过设置节点 `isExpanded = true` 的方式，这种方式设置后节点能正常被折叠展开，只是默认为展开状态，伪代码如下：
+[2] 通过设置节点 `isExpanded = true` 的方式，这种方式设置后节点能正常被折叠展开，只是默认为展开状态，伪代码如下：
 
 ```ts
 Class DemoTreeNode extends TreeNode {
