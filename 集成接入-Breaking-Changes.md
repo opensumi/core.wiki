@@ -25,6 +25,41 @@ const { Path } = path;
 
 后续 `platform.ts` 及 `os.ts` 文件中使用相同的 `OperatingSystem` 定义，同时，在 `ICommonService` 中使用 `getBackendOS` 方法返回类型将不会是 `OS.type` 而是 `OperatingSystem`。 
 
+## RecycleTree 使用方法调整
+
+> 自 v2.17.0 版本起，见 [#866](https://github.com/opensumi/core/pull/866)
+
+1. 创建节点的方式更简单，无需再顾虑缓存及 ID 创建问题，相关逻辑已在 Tree 内部逻辑处理
+2. 调用 `Refresh`, `expandNode/collapseNode`, `ensureVisible` 等文件操作方法无需顾虑时序问题，内部处理
+3. 自定义的节点需要保证 `name` 的值在同一层级下的唯一性，默认会使用唯一的 id 作为 `name`，如果有根据路径查找节点的需求需要自定义节点 path 的生成路径（以文件树为例子，为了保证节点路径可索引及唯一性，可以使用 uri 作为节点 name 的值）, 大部分场景下，尽量以 `displayName` 作为渲染的内容是最稳妥的做法
+4. 如果需要创建默认展开的树节点，支持如下两种方式：
+
+a. 通过设置节点 `expanded = true` 的方式，这种方式设置后节点将不能被折叠，伪代码如下：
+
+```ts
+Class DemoTreeNode extends TreeNode {
+  ...
+  get expanded() {
+    return true;
+  }
+  ...
+
+}
+```
+
+b. 通过设置节点 `isExpanded = true` 的方式，这种方式设置后节点能正常被折叠展开，只是默认为展开状态，伪代码如下：
+
+```ts
+Class DemoTreeNode extends TreeNode {
+  ...
+  constructor() {
+    this.isExpanded = true;
+  }
+  ...
+
+}
+```
+
 ## 部分模块导出结构调整
 
 > 自 v2.17.0 版本起，见 [#639](https://github.com/opensumi/core/pull/639)
