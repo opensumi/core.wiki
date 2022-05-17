@@ -1,5 +1,10 @@
 本文档记录自 `v2.14.0` 版本开始后续的部分集成方升级中可能遇到的一些 BK 问题。
 
+## 修改 `Schemas` 为 `Schemes`
+> 自 v2.18.0 版本起，见 [#1013](https://github.com/opensumi/core/pull/1013)
+
+修改错误的拼写问题，同时让 `Schemes` 作为全局的 scheme 定义变量，方便复用
+
 ## 修改 `ExplorerContainerId` 为 `EXPLORER_CONTAINER_ID`
 > 自 v2.18.0 版本起，见 [#784](https://github.com/opensumi/core/pull/860)
 
