@@ -1,5 +1,14 @@
 本文档记录自 `v2.14.0` 版本开始后续的部分集成方升级中可能遇到的一些 BK 问题。
 
+## 修改 `ExplorerContainerId` 为 `EXPLORER_CONTAINER_ID`
+> 自 v2.18.0 版本起，见 [#784](https://github.com/opensumi/core/pull/860)
+
+由于全局视图 ID 存在多种写法，后续所有视图 ID 均统一为全大写格式，如 `EXPLORER_CONTAINER_ID`, 使用到的集成方需要用如下方式引用：
+
+```ts
+import { EXPLORER_CONTAINER_ID } from '@opensumi/ide-explorer/lib/browser/explorer-contribution';
+```
+
 ## 新增 `@opensumi/ide-utils` 模块，部分工具方法引入方式调整
 
 > 自 v2.18.0 版本起，见 [#784](https://github.com/opensumi/core/pull/784)
