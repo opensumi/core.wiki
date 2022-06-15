@@ -22,7 +22,7 @@ startServer([
 ])
 ```
 
-## 依赖项变更：`@opensumi/vscode-ripgrep` -> `@opensumi/ripgrep` [#1189](https://github.com/opensumi/core/pull/1189)
+## 重要依赖变更 (`@opensumi/vscode-ripgrep` -> `@opensumi/ripgrep`) [#1189](https://github.com/opensumi/core/pull/1189)
 
 变更接入方案：
 
