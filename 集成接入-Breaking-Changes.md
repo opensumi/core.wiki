@@ -22,6 +22,13 @@ startServer([
 ])
 ```
 
+## 依赖项变更：`@opensumi/vscode-ripgrep` -> `@opensumi/ripgrep` [#1189](https://github.com/opensumi/core/pull/1189)
+
+变更接入方案：
+
+1. 将代码中的依赖 `@opensumi/vscode-ripgrep` 依赖替换为 `@opensumi/ripgrep`。
+2. 请检查你的 webpack 配置中的 externals 属性配置是否变为 `@opensumi/ripgrep`。
+3. 请检查你的 electron 打包脚本中是否有设置 asarUnpack 属性为新的 `@opensumi/ripgrep`
 
 
 # v2.18.0 及以前
