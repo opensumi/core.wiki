@@ -1,5 +1,31 @@
 本文档记录自 `v2.14.0` 版本开始后续的部分集成方升级中可能遇到的一些 BK 问题。
 
+# v2.19.0
+
+## `@opensumi/ide-file-search` 包已被废弃 [#1189](https://github.com/opensumi/core/pull/1189)
+
+在 v2.18 及以前，存在两个功能相同的包：`@opensumi/ide-file-search` 和 `@opensumi/ide-search`，并且存在了大量重复代码。
+
+变更接入方案：
+
+1. 直接将代码中的 `@opensumi/ide-file-search` 依赖替换为 `@opensumi/ide-search`。
+2. 将 package.json 中的 `@opensumi/ide-file-search` 依赖替换为 `@opensumi/ide-search`。
+3. 将从 `@opensumi/ide-file-search` 引入的 `FileSearchModule` 替换为从 `@opensumi/ide-search` 引入的 `SearchModule`。
+
+```diff
+- import { FileSearchModule } from '@opensumi/ide-file-search/lib/node';
+import { SearchModule } from '@opensumi/ide-search/lib/node';
+
+startServer([
+-  FileSearchModule,
+  SearchModule,
+])
+```
+
+
+
+# v2.18.0 及以前
+
 ## 修改 `Schemas` 为 `Schemes`
 > 自 v2.18.0 版本起，见 [#1013](https://github.com/opensumi/core/pull/1013)
 
