@@ -2,7 +2,7 @@
 
 本文档记录自 `v2.14.0` 版本开始后续的部分集成方升级中可能遇到的一些 Breaking Change 问题。
 
-# v2.19.0
+# [待定] v3.0.0
 
 ## `@opensumi/ide-file-search` 包已被废弃 [#1189](https://github.com/opensumi/core/pull/1189)
 
