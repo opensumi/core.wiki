@@ -15,7 +15,7 @@
 
 点击 Run Workflows, 然后输入相应参数即可。
 
-<img width="389" alt="image" src="https://user-images.githubusercontent.com/13938334/163807281-d2ae6a18-8041-4e05-9090-27f5e340107a.png">
+<img width="335" alt="CleanShot 2022-07-11 at 10 15 22@2x" src="https://user-images.githubusercontent.com/13938334/178176146-c77ba0e3-6eef-4771-b08b-8853bf40387f.png">
 
 随后就等待构建完成即可。
 
