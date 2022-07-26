@@ -32,6 +32,13 @@ startServer([
 2. 请检查你的 webpack 配置中的 externals 属性配置是否变为 `@opensumi/ripgrep`。
 3. 请检查你的 electron 打包脚本中是否有设置 asarUnpack 属性为新的 `@opensumi/ripgrep`
 
+# v2.19.0
+
+## `@opensumi/ide-utils` 中引用的路径变更
+
+以下文件有变更：
+
+- [packages/utils/src/promise-util.ts → packages/utils/src/promises.ts](https://github.com/opensumi/core/pull/1102/files#diff-6b05ae51fd00ad262172004863b1c1727f0d05b7a96ad2f2e078f7befeae3272)
 
 # v2.18.0 及以前
 
