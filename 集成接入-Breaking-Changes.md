@@ -49,6 +49,44 @@ externals: [
 
 其他修改同理，建议直接在项目仓库中搜索 `nsfw` 逐个进行替换。
 
+### 终端相关
+
+#### 修正 TerminalServiceClientImpl.create2 返回的 INodePtyInstance 对象中的 typo
+
+```diff
+// packages/terminal-next/src/node/terminal.service.client.ts
+export interface INodePtyInstance {
+  id: string;
+  name: string;
+  pid: number;
+-  proess: string;
++  process: string;
+  shellPath?: string;
+}
+```
+#### 移除 ITerminalClientFactory，请替换为 ITerminalClientFactory2，用法保持一致
+
+```diff
+-  @Autowired(ITerminalClientFactory)
+-  protected readonly clientFactory: ITerminalClientFactory;
++  @Autowired(ITerminalClientFactory2)
++  protected readonly clientFactory2: ITerminalClientFactory2;
+
+createTerminal() {
+- const client = await this.clientFactory(widget, /** @type TerminalOptions */ options);
++ const client = await this.clientFactory2(widget, /** @type ICreateTerminalOptions */ options);
+}
+```
+
+#### `ITerminalController` 中的 `createClientWithWidget2` 重命名为 `createTerminalWithWidgetByTerminalOptions`
+
+因为可以通过不同 interface 的入参来创建 Terminal，所以在方法命名展示出来：
+```ts
+  createTerminal(options: ICreateTerminalOptions): Promise<ITerminalClient>;
+  createTerminalWithWidget(options: ICreateTerminalWithWidgetOptions): Promise<ITerminalClient>;
+  createTerminalWithWidgetByTerminalOptions(options: ICreateClientWithWidgetOptions): Promise<ITerminalClient>;
+```
+
 ## v2.19.0
 
 ### `@opensumi/ide-utils` 中引用的路径变更
