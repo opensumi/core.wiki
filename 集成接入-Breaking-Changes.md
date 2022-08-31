@@ -96,13 +96,18 @@ createTerminal() {
   createTerminalWithWidgetByTerminalOptions(options: ICreateClientWithWidgetOptions): Promise<ITerminalClient>;
 ```
 
-### 5. `IWorkspaceService` 定义位置移动
+### 5. `IWorkspaceService` 和 `IMainLayoutService` 定义位置移动
 
 修改下面的代码引入方式：
 
 ```diff
 - import { IWorkspaceService } from '@opensumi/ide-workspace/lib/common/workspace-defination';
 + import { IWorkspaceService } from '@opensumi/ide-workspace';
+```
+
+```diff
+- import { IMainLayoutService } from '@opensumi/ide-main-layout/lib/common/main-layout.defination';
++ import { IMainLayoutService } from '@opensumi/ide-main-layout';
 ```
 
 ## v2.19.0
