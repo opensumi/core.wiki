@@ -4,7 +4,15 @@
 
 ## v2.20.0 [待发布]
 
-### 问题/输出面板 ContainerID 修改
+### 1. 部分模块命令定义移动至 `@opensumi/ide-core-browser`
+
+如 `TERMINAL_COMMANDS`, `LAYOUT_COMMANDS`, `MARKER_COMMANDS`, `SCM_COMMANDS`, `QUICK_OPEN_COMMANDS` 等公共依赖均移动至 [common.command.ts](https://github.com/opensumi/core/blob/697663d7e1ae02baca062a0d08e28630ab25b9c6/packages/core-browser/src/common/common.command.ts) 文件，使用时需要调整一下引入路径，建议统一通过下面路径引入：
+
+```ts
+import { TERMINAL_COMMANDS } from '@opensumi/ide-core-browser';
+```
+
+### 2. 部分面板 ContainerID 修改
 
 移除了 ID 中的 `ide-` 前缀，使其与框架其他区域视图 ID 命名方式统一。
 
@@ -22,7 +30,7 @@
 + const OUTPUT_CONTAINER_ID = 'output';
 ```
 
-### 采用 `@parcel/watcher` 作为文件服务新的监听库
+### 3. 采用 `@parcel/watcher` 作为文件服务新的监听库
 
 为了进一步提升框架文件服务的监听性能以及准确性，我们在该版本替换 `nsfw` 依赖为了 `@parcel/watcher`。
 
@@ -49,7 +57,7 @@ externals: [
 
 其他修改同理，建议直接在项目仓库中搜索 `nsfw` 逐个进行替换。
 
-### 终端相关
+### 4. 终端相关
 
 #### 修正 TerminalServiceClientImpl.create2 返回的 INodePtyInstance 对象中的 typo
 
