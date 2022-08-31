@@ -59,7 +59,7 @@ externals: [
 
 ### 4. 终端相关
 
-#### 修正 TerminalServiceClientImpl.create2 返回的 INodePtyInstance 对象中的 typo
+#### 修正 TerminalServiceClientImpl.create2 返回的 INodePtyInstance 对象中的 typo  [opensumi/core/pull/1528](https://github.com/opensumi/core/pull/1528/files#diff-612b846b66d7a7fa610c759d4dd0da9066d87aa1bc5ffbed1ac975762b633288L99)
 
 ```diff
 // packages/terminal-next/src/node/terminal.service.client.ts
@@ -72,7 +72,7 @@ export interface INodePtyInstance {
   shellPath?: string;
 }
 ```
-#### 移除 ITerminalClientFactory，请替换为 ITerminalClientFactory2，用法保持一致
+#### 移除 ITerminalClientFactory，请替换为 ITerminalClientFactory2，用法保持一致  [opensumi/core/pull/1528](https://github.com/opensumi/core/pull/1528/files#diff-a8de8caed40e0946a999164ec3ab3b4c053a2abf0bd1ac6365ef89c39167b744L797)
 
 ```diff
 -  @Autowired(ITerminalClientFactory)
@@ -86,7 +86,7 @@ createTerminal() {
 }
 ```
 
-#### `ITerminalController` 创建终端的 API 有变更
+#### `ITerminalController` 创建终端的 API 有变更  [opensumi/core/pull/1528](https://github.com/opensumi/core/pull/1528/files#diff-a8de8caed40e0946a999164ec3ab3b4c053a2abf0bd1ac6365ef89c39167b744)
 - `createClientWithWidget2` 重命名为 `createTerminalWithWidgetByTerminalOptions`
 - 移除 `createClientWithWidget`
 
@@ -113,7 +113,7 @@ createTerminal() {
 + });
 ```
 
-#### `ITerminalClient` 移除 `options` 属性增加 `launchConfig` 属性 https://github.com/opensumi/core/pull/1528/files#diff-a8de8caed40e0946a999164ec3ab3b4c053a2abf0bd1ac6365ef89c39167b744
+#### `ITerminalClient` 移除 `options` 属性增加 `launchConfig` 属性 [opensumi/core/pull/1528](https://github.com/opensumi/core/pull/1528/files#diff-a8de8caed40e0946a999164ec3ab3b4c053a2abf0bd1ac6365ef89c39167b744)
 
 `TerminalOptions` 这个类型原本只是给插件 API 用作创建终端的入参，我们在整个 OpenSumi 内部需要使用 `IShellLaunchConfig` 来进行终端的创建。
 我们在 `v2.15.0` 上实现了 `IShellLaunchConfig`，并且兼容了之前的 `TerminalOptions` 写法。
@@ -142,7 +142,7 @@ class TerminalClient {
 ```
 
 
-比如在 Task 中对于 TerminalClient 的取值有用到 `.options`，现在全部改为了 `.launchConfig` (https://github.com/opensumi/core/pull/1528/files#diff-dd337bdb9fc1d4a618733d977673e9bf9e1fe67b8cde51da869837541f6c3f06R248)。
+比如在 Task 中对于 TerminalClient 的取值有用到 `.options`，现在全部改为了 `.launchConfig`，变更可见： [opensumi/core/pull/1528](https://github.com/opensumi/core/pull/1528/files#diff-dd337bdb9fc1d4a618733d977673e9bf9e1fe67b8cde51da869837541f6c3f06R248)。
 
 ### 5. `IWorkspaceService` 和 `IMainLayoutService` 定义位置移动
 
