@@ -93,9 +93,10 @@ createTerminal() {
 因为可以通过不同 interface 的入参来创建 Terminal，所以在方法命名展示出来：
 ```ts
   createTerminal(options: ICreateTerminalOptions): Promise<ITerminalClient>;
-  createTerminalWithWidget(options: ICreateTerminalWithWidgetOptions): Promise<ITerminalClient>;
+  createTerminalWithWidget(options: ICreateTerminalOptions): Promise<ITerminalClient>;
   createTerminalWithWidgetByTerminalOptions(options: ICreateClientWithWidgetOptions): Promise<ITerminalClient>;
 ```
+
 如果以前使用的是 `createClientWithWidget`，可以改为：
 ```diff
 - this.terminalController.createClientWithWidget({
@@ -112,8 +113,36 @@ createTerminal() {
 + });
 ```
 
+#### `ITerminalClient` 移除 `options` 属性增加 `launchConfig` 属性 https://github.com/opensumi/core/pull/1528/files#diff-a8de8caed40e0946a999164ec3ab3b4c053a2abf0bd1ac6365ef89c39167b744
+
+`TerminalOptions` 这个类型原本只是给插件 API 用作创建终端的入参，我们在整个 OpenSumi 内部需要使用 `IShellLaunchConfig` 来进行终端的创建。
+我们在 `v2.15.0` 上实现了 `IShellLaunchConfig`，并且兼容了之前的 `TerminalOptions` 写法。
+
+并且 `ITerminalClient` 有一个属性 `_terminalOptions` 来保存自己被创建时的参数，外部可以通过 `options` 这个 getter 来拿到该值。自 `v2.20.0` 开始，我们移除掉了 `ITerminalClient` 内部的所有 TerminalOptions 逻辑，变更如下：
+
+```diff
+class TerminalClient {
+-   get options() {
+-    return this._terminalOptions;
+-   }
+-   updateOptions(options: TerminalOptions) {
+-     // ...
+-   }
+-
++   get launchConfig(): IShellLaunchConfig {
++     return this._launchConfig;
++   }
++   updateLaunchConfig(launchConfig: IShellLaunchConfig) {
++     // ...
++   }
++   updateTerminalName(options: ITerminalNameOptions) {
++     // ...
++   }
+}
+```
 
 
+比如在 Task 中对于 TerminalClient 的取值有用到 `.options`，现在全部改为了 `.launchConfig` (https://github.com/opensumi/core/pull/1528/files#diff-dd337bdb9fc1d4a618733d977673e9bf9e1fe67b8cde51da869837541f6c3f06R248)。
 
 ### 5. `IWorkspaceService` 和 `IMainLayoutService` 定义位置移动
 
