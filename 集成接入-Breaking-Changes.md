@@ -86,8 +86,9 @@ createTerminal() {
 }
 ```
 
-#### `ITerminalController` 中的 `createClientWithWidget2` 重命名为 `createTerminalWithWidgetByTerminalOptions`
-#### `ITerminalController` 中的 `createClientWithWidget` 重命名为 `createTerminalWithWidget`
+#### `ITerminalController` 创建终端的 API 有变更
+- `createClientWithWidget2` 重命名为 `createTerminalWithWidgetByTerminalOptions`
+- `createClientWithWidget` 重命名为 `createTerminalWithWidget`
 
 因为可以通过不同 interface 的入参来创建 Terminal，所以在方法命名展示出来：
 ```ts
@@ -95,6 +96,8 @@ createTerminal() {
   createTerminalWithWidget(options: ICreateTerminalWithWidgetOptions): Promise<ITerminalClient>;
   createTerminalWithWidgetByTerminalOptions(options: ICreateClientWithWidgetOptions): Promise<ITerminalClient>;
 ```
+
+
 
 ### 5. `IWorkspaceService` 和 `IMainLayoutService` 定义位置移动
 
