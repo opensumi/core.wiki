@@ -88,7 +88,7 @@ createTerminal() {
 
 #### `ITerminalController` 创建终端的 API 有变更
 - `createClientWithWidget2` 重命名为 `createTerminalWithWidgetByTerminalOptions`
-- `createClientWithWidget` 重命名为 `createTerminalWithWidget`
+- 移除 `createClientWithWidget`
 
 因为可以通过不同 interface 的入参来创建 Terminal，所以在方法命名展示出来：
 ```ts
@@ -96,6 +96,22 @@ createTerminal() {
   createTerminalWithWidget(options: ICreateTerminalWithWidgetOptions): Promise<ITerminalClient>;
   createTerminalWithWidgetByTerminalOptions(options: ICreateClientWithWidgetOptions): Promise<ITerminalClient>;
 ```
+如果以前使用的是 `createClientWithWidget`，可以改为：
+```diff
+- this.terminalController.createClientWithWidget({
+-   name: terminalName,
+-   shellArgs: ['-c', ...args],
+-   cwd: cwd,
+- })
++ this.terminalController.createTerminalWithWidgetByTerminalOptions({
++   terminalOptions: {
++     name: terminalName,
++     shellArgs: ['-c', ...args],
++     cwd: cwd,
++   },
++ });
+```
+
 
 
 
