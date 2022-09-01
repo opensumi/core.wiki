@@ -158,6 +158,19 @@ class TerminalClient {
 + import { IMainLayoutService } from '@opensumi/ide-main-layout';
 ```
 
+### 6. 升级 `vscode-textmate` 及 `vscode-oniguruma`
+
+由于更新了 Monaco Editor 版本，需要将依赖的 `vscode-textmate` 及 `vscode-origuruma` 升级到最新版本
+
+```diff
+- "vscode-textmate": "5.4.0"
++ "vscode-textmate": "7.0.1"
+```
+
+```diff
+- "vscode-oniguruma": "1.5.1"
++ "vscode-oniguruma": "1.6.1"
+```
 ## v2.19.0
 
 ### `@opensumi/ide-utils` 中引用的路径变更
