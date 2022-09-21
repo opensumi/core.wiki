@@ -171,6 +171,14 @@ class TerminalClient {
 - "vscode-oniguruma": "1.5.1"
 + "vscode-oniguruma": "1.6.1"
 ```
+
+### 7. 升级 `xterm`
+
+升级 xterm 到 `5.0.0-beta.36`
+如果你在代码中也使用到了，变更见：
+- https://github.com/opensumi/core/pull/1636
+
+
 ## v2.19.0
 
 ### `@opensumi/ide-utils` 中引用的路径变更
