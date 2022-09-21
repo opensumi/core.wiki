@@ -176,6 +176,7 @@ class TerminalClient {
 
 升级 xterm 到 `5.0.0-beta.36`
 如果你在代码中也使用到了，变更见：
+- https://github.com/xtermjs/xterm.js/releases
 - https://github.com/opensumi/core/pull/1636
 
 
