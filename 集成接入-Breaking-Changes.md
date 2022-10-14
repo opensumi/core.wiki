@@ -4,21 +4,8 @@
 
 ## v2.20.3
 
-> 由于没有想到这有个 breaking change 而意外引入的 breaking change
+**请使用 v2.20.4**
 
-### 1. `registerSettingSection` 的 `localized` 字段改为 `i18n`
-
-```diff
-    registry.registerSettingSection('editor', {
-      preferences: [
-        {
-          id: 'preferenceId',
--         localized: 'a.b',
-+         i18n: 'a.b',
-        },
-      ],
-    });
-```
 
 ## v2.20.0
 
