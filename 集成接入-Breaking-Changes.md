@@ -2,6 +2,9 @@
 
 本文档记录自 `v2.14.0` 版本开始后续的部分集成方升级中可能遇到的一些 Breaking Change 问题。
 
+## v2.20.9
+TerminalContainerId 转为 TERMINAL_CONTAINER_ID
+
 ## v2.20.3
 
 **请使用 v2.20.4**
