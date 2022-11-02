@@ -9,7 +9,7 @@ The Terminal View ID changed from `TerminalContainerId` to `TERMINAL_CONTAINER_I
 
 ### 1. Some module command definitions moved to `@opensumi/ide-core-browser`
 
-Common dependencies such as `TERMINAL_COMMANDS`, `LAYOUT_COMMANDS`, `MARKER_COMMANDS`, `SCM_COMMANDS`, `QUICK_OPEN_COMMANDS` are moved to [common.command.ts](https://github.com/opensumi/core/blob/697663d7e1ae02baca062a0d08e28630ab25b9c6/ packages/core-browser/src/common/common.command.ts) file, you need to adjust the import path when using it.
+Common dependencies such as `TERMINAL_COMMANDS`, `LAYOUT_COMMANDS`, `MARKER_COMMANDS`, `SCM_COMMANDS`, `QUICK_OPEN_COMMANDS` are moved to [common.command.ts](https://github.com/opensumi/core/blob/697663d7e1ae02baca062a0d08e28630ab25b9c6/packages/core-browser/src/common/common.command.ts) file, you need to adjust the import path when using it.
 
 It is recommended to uniformly import it through the following paths:
 
