@@ -4,7 +4,7 @@
   * [版本功能验证列表 [TEMPLATE]](https://github.com/opensumi/core/wiki/%E7%89%88%E6%9C%AC%E5%8A%9F%E8%83%BD%E9%AA%8C%E8%AF%81%E5%88%97%E8%A1%A8-%5BTEMPLATE%5D)
 
 **Troubleshooting**
-  * [集成接入 Breaking Changes](https://github.com/opensumi/core/wiki/%E9%9B%86%E6%88%90%E6%8E%A5%E5%85%A5-Breaking-Changes)
+  * [Breaking Changes](https://github.com/opensumi/core/wiki/Breaking-Changes)
 
 **Color Tokens & Themes**
 * [[主题色板]]
