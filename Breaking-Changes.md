@@ -1,6 +1,13 @@
 
 For some reason, in `v2.x.y` there may also be a Break Change in the `x` bit.
 
+## v2.21.0
+
+We added a new Provider in `ElectronBasicModule`: ElectronHeaderService, which allow you change the header text in Electron. 
+
+![image](https://user-images.githubusercontent.com/13938334/202355419-2a720fbe-bc0a-45e8-924b-50a4b8645c29.png)
+
+
 ## v2.20.9
 
 The Terminal View ID changed from `TerminalContainerId` to `TERMINAL_CONTAINER_ID`.
