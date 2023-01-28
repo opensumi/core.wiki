@@ -1,6 +1,12 @@
 
 For some reason, in `v2.x.y` there may also be a Break Change in the `x` bit.
 
+## v2.22.0
+```diff
+- import { ClientApp } from '@opensumi/ide-core-browser';
++ import { ClientApp } from '@opensumi/ide-core-browser/lib/bootstrap/app';
+```
+
 ## v2.21.0
 
 We added a new Provider in `ElectronBasicModule`: ElectronHeaderService, which allow you change the header text in Electron. 
