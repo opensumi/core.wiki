@@ -15,40 +15,40 @@ P0 优先级为2023年一定实现功能需求、P1、P2、P3优先级依次递�
 
 ## 布局
 
-- [ ] 自定义视图能力升级，优化 Layout 性能
+- [ ] 自定义视图能力升级，优化 Layout 性能 **@erha19**
 
 ## 组件
 
-- [ ] 建设 IDE 组件库 `@opensumi/ide-components`
+- [ ] 建设 IDE 组件库 `@opensumi/ide-components` **@Ricbet**
 
 ## Electron
 
-- [ ] Node 单进程改造多进程
-- [ ] 移除对 isElectronRenderer 的判断
-- [ ] 原生弹窗支持
-- [ ] ElectronEnv 改造
+- [ ] Node 单进程改造多进程 **@yantze**
+- [ ] 移除对 isElectronRenderer 的判断 **@bytemain**
+- [ ] 原生弹窗支持 **@yantze**
+- [ ] ElectronEnv 改造 **@yantze**
 
 ## 终端
 
-- [ ] PTY 多进程改造
+- [ ] PTY 多进程改造 **@erha19**
 
 ## 架构改进
 
-- [ ] fs watcher 多进程改造
-- [ ] 通信链路改造，自定义通信库 `@opensumi/rpc`
-- [ ] ws 多通道链路改造
+- [ ] fs watcher 多进程改造 **@pipiiiiii** **@life2015**
+- [ ] 通信链路改造，自定义通信库 `@opensumi/rpc` **@yantze** **@bytemain**
+- [ ] ws 多通道链路改造 **@pipiiiiii**
 
 ## 工程化
 
-- [ ] React 18 升级
+- [ ] React 18 升级 **@Ricbet**
 
 ## OpenSumi Design
 
-- [ ] Git SCM 体验升级
-- [ ] 调试配置 UI 化
-- [ ] 3-way merge editor 体验升级（如: 支持撤销回退）
-- [ ] 去 Git 化的 LocalHistory 支持
-- [ ] 🚀 Terminal UI 增强
+- [ ] Git SCM 体验升级 **@Ricbet**
+- [ ] 调试配置 UI 化 **@Ricbet**
+- [ ] 3-way merge editor 体验升级（如: 支持撤销回退） **@Ricbet**
+- [ ] 去 Git 化的 LocalHistory 支持 **@Ricbet**
+- [ ] 🚀 Terminal UI 增强 **@life2015**
 
 ## 模块
 
@@ -56,7 +56,7 @@ P0 优先级为2023年一定实现功能需求、P1、P2、P3优先级依次递�
 
 ## 插件市场
 
-- [ ] 插件市场发布
-- [ ] 插件研发相关工具链支持
-- [ ] 内置部分 OpenSumi 插件，由官方维护
+- [ ] 插件市场发布 **@jinboker**
+- [ ] 插件研发相关工具链支持 **@jinboker**
+- [ ] 内置部分 OpenSumi 插件，由官方维护 **@Ricbet**
 
