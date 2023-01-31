@@ -45,7 +45,7 @@ P0 优先级为2023年一定实现功能需求、P1、P2、P3优先级依次递�
 
 - [ ] ws 多通道链路改造
 
-## OpenSumi Design 发布
+## OpenSumi Design
 
 - [ ] Git SCM 体验升级
 - [ ] 调试配置 UI 化
