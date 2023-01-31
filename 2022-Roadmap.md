@@ -21,7 +21,7 @@ P0 优先级为2021年一定实现功能需求、P1、P2、P3优先级依次递�
 
 ## 布局
 
-- [ ] 🏃 tab groups 重构 @MMhunter
+- [ ] ~~🏃 tab groups 重构 @MMhunter~~
 
 ## 调试
 
@@ -32,12 +32,12 @@ P0 优先级为2021年一定实现功能需求、P1、P2、P3优先级依次递�
 ## Git
 
 - [x] 支持新版本 GitLens 12.1.1 @erha19
-- [ ] Git 插件升级到最新版(目前 1.44) @erha19 @Ricbet
+- [x] Git 插件升级到最新版(目前 1.44) @erha19 @Ricbet
 
 ## 文件系统
 
-- [ ] 💪 支持跨窗口复制或粘贴文件，寻找跨 Web 或 Electron 窗口复制或粘贴文件的新方法。 @erha19
-- [ ] 💪 将 nsfw 替换为 @parcel/watcher @erha19 @life2015
+- [x] 💪 支持跨窗口复制或粘贴文件，寻找跨 Web 或 Electron 窗口复制或粘贴文件的新方法。 @erha19
+- [x] 💪 将 nsfw 替换为 @parcel/watcher @erha19 @life2015
 
 ## 终端
 
@@ -46,7 +46,7 @@ P0 优先级为2021年一定实现功能需求、P1、P2、P3优先级依次递�
 
 ## 组件
 
-- [ ] 🏃 使用@opensumi/ide-components 作为 `sumi-browser` 导出的默认组件。 @erha19
+- [x] 🏃 使用@opensumi/ide-components 作为 `sumi-browser` 导出的默认组件。 @erha19
 - [x] 🏃 从 `@opensumi/ide-core-common` 和 `@opensumi/ide-core-components` 中拆分一个 utils 模块。 @erha19
 - [ ] 🏃 React 18 升级 @Aaaaash
 
@@ -58,7 +58,7 @@ P0 优先级为2021年一定实现功能需求、P1、P2、P3优先级依次递�
 
 ## 文档
 
-- [ ] 🏃 提供更多 OpenSumi 模块拓展示例。 @hacke2 @Aaaaash @erha19
+- [x] 🏃 提供更多 OpenSumi 模块拓展示例。 @hacke2 @Aaaaash @erha19
 - [x] 🏃 新的官方网站`opensumi.com` 建设。 @erha19
 
 ## 插件市场
@@ -72,7 +72,7 @@ P0 优先级为2021年一定实现功能需求、P1、P2、P3优先级依次递�
 
 ## 探索性功能
 
-- [ ] 🚀 插件视图扩展能力采用新的新沙盒模式。 @Aaaaash
+- [ ] ~~🚀 插件视图扩展能力采用新的新沙盒模式。 @Aaaaash~~
 - [ ] ~~🚀 尝试兼容 Github Copilot 插件 @Aaaaash。 @hacke2~~
 - [ ] 🚀 支持通过 Node Worker 创建插件进程获取更好的性能，例如 [microsoft/vscode#135774](https://github.com/microsoft/vscode/pull/135774) @Aaaaash 
-- [ ] 🚀 支持 Welcome API @Ricbet
+- [x] 🚀 支持 Welcome API @Ricbet
