@@ -23,10 +23,10 @@ P0 优先级为2023年一定实现功能需求、P1、P2、P3优先级依次递�
 
 ## Electron
 
-- [ ] Node 单进程改造多进程 **@yantze**
-- [ ] 移除对 isElectronRenderer 的判断 **@bytemain**
-- [ ] 原生弹窗支持 **@yantze**
-- [ ] ElectronEnv 改造 **@yantze**
+- [ ] Node 多进程改造 **@yantze**
+- [ ] 移除对 `isElectronRenderer` 的判断 **@bytemain**
+- [ ] Electron 原生弹窗支持 **@yantze**
+- [ ] `ElectronEnv` 改造 **@yantze**
 
 ## 终端
 
@@ -34,25 +34,17 @@ P0 优先级为2023年一定实现功能需求、P1、P2、P3优先级依次递�
 
 ## 架构改进
 
-- [ ] fs watcher 多进程改造 **@pipiiiiii** **@life2015**
+- [ ] FileSystem Watcher 多进程改造 **@pipiiiiii** **@life2015**
 - [ ] 通信链路改造，自定义通信库 `@opensumi/rpc` **@yantze** **@bytemain**
-- [ ] ws 多通道链路改造 **@pipiiiiii**
-
-## 工程化
-
-- [ ] React 18 升级 **@Ricbet**
+- [ ] WebSocket 多通道改造，优化通信性能 **@pipiiiiii**
 
 ## OpenSumi Design
 
 - [ ] Git SCM 体验升级 **@Ricbet**
 - [ ] 调试配置 UI 化 **@Ricbet**
-- [ ] 3-way merge editor 体验升级（如: 支持撤销回退） **@Ricbet**
+- [ ] 3-way Merge Editor 体验升级（如: 支持撤销回退） **@Ricbet**
 - [ ] 去 Git 化的 LocalHistory 支持 **@Ricbet**
 - [ ] 🚀 Terminal UI 增强 **@life2015**
-
-## 模块
-
-- [ ] 合并冗余模块，精简包结构，移除部分模块里的兼容性实现
 
 ## 插件市场
 
@@ -60,3 +52,14 @@ P0 优先级为2023年一定实现功能需求、P1、P2、P3优先级依次递�
 - [ ] 插件研发相关工具链支持 **@jinboker**
 - [ ] 内置部分 OpenSumi 插件，由官方维护 **@Ricbet**
 
+## 架构
+
+- [ ] 合并冗余模块，精简包结构，移除部分模块里的兼容性实现
+
+## 依赖升级
+
+- [ ] React 18 升级 **@Ricbet**
+
+## 文档
+
+- [ ] 💪 新增自定义视图完整文档及案例
