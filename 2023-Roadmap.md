@@ -16,6 +16,7 @@
 - 自定义视图能力的升级与整体视图层的性能优化
 - 持续完善文档与案例，输出专业的技术文章与集成方案设计等内容
 - 更新的 VS Code 插件 API 适配
+- 清理冗余的模块，精简代码，让框架更轻量
 
 ## VS Code 标准 API 适配
 
@@ -25,9 +26,9 @@
 ## 布局
 
 - [ ] 自定义视图能力升级，优化布局性能 **@erha19**
-  -[ ] 支持 Tab API，同构渲染
-  -[ ] 优化界面拖拽性能，让页面渲染更顺畅
-  -[ ] 针对视图全面的定制文档
+  - [ ] 支持 Tab API，同构渲染
+  - [ ] 优化界面拖拽性能，让页面渲染更顺畅
+  - [ ] 针对视图全面的定制文档
 
 ## 组件
 
@@ -37,8 +38,8 @@
 ## 架构改进
 
 - [ ] Node PTY (终端) 多进程改造 **@erha19**
-  -[ ] 简化 Terminal 相关逻辑 ID，移除多余拼接逻辑 [#1125](https://github.com/opensumi/core/issues/1125)
-  -[ ] 支持 Electron 环境下终端保活能力
+  - [ ] 简化 Terminal 相关逻辑 ID，移除多余拼接逻辑 [#1125](https://github.com/opensumi/core/issues/1125)
+  - [ ] 支持 Electron 环境下终端保活能力
 - [ ] FileSystem Watcher 多进程改造 **@pipiiiiii** **@life2015**
 - [ ] 通信链路改造，自定义通信库 `@opensumi/rpc` **@yantze** **@bytemain**
 - [ ] WebSocket 多通道改造，优化通信性能 **@pipiiiiii**
@@ -57,8 +58,8 @@
 - [ ] 调试配置 UI 化 **@Ricbet**
 - [ ] 3-way Merge Editor 体验升级（如: 支持撤销回退） **@Ricbet**
 - [ ] 去 Git 化的 LocalHistory 支持。**@Ricbet**
-  -[ ] 提供本地化的代码历史存储，不依赖 git 插件，解决一些 git reset 等误操作行为导致的代码丢失问题
-  -[ ] 解决未保存的代码刷新后撤销堆栈内容丢失的问题 
+  - [ ] 提供本地化的代码历史存储，不依赖 git 插件，解决一些 git reset 等误操作行为导致的代码丢失问题
+  - [ ] 解决未保存的代码刷新后撤销堆栈内容丢失的问题 
 - [ ] 🚀 Terminal UI 增强 **@life2015**
 
 ## 插件市场
