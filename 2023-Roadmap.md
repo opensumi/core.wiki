@@ -1,7 +1,5 @@
 ##### 注解介绍：
-​
-P0 优先级为2023年一定实现功能需求、P1、P2、P3优先级依次递减，其中 P2、P3 优先级多为探索性功能
-​
+​​
 | 注解 | 描述 |
 | --- | --- |
 | 🏃 | 该项目已经正在进行 |
@@ -20,6 +18,15 @@ P0 优先级为2023年一定实现功能需求、P1、P2、P3优先级依次递�
 ## 组件
 
 - [ ] 建设 IDE 组件库 `@opensumi/ide-components` **@Ricbet**
+- [ ] 完善 `@opensumi/ide-components` 组件库文档
+
+## 架构改进
+
+- [ ] Node PTY (终端) 多进程改造 **@erha19**
+- [ ] FileSystem Watcher 多进程改造 **@pipiiiiii** **@life2015**
+- [ ] 通信链路改造，自定义通信库 `@opensumi/rpc` **@yantze** **@bytemain**
+- [ ] WebSocket 多通道改造，优化通信性能 **@pipiiiiii**
+- [ ] 合并冗余模块，精简包结构，移除部分模块里的兼容性实现
 
 ## Electron
 
@@ -27,16 +34,6 @@ P0 优先级为2023年一定实现功能需求、P1、P2、P3优先级依次递�
 - [ ] 移除对 `isElectronRenderer` 的判断 **@bytemain**
 - [ ] Electron 原生弹窗支持 **@yantze**
 - [ ] `ElectronEnv` 改造 **@yantze**
-
-## 终端
-
-- [ ] PTY 多进程改造 **@erha19**
-
-## 架构改进
-
-- [ ] FileSystem Watcher 多进程改造 **@pipiiiiii** **@life2015**
-- [ ] 通信链路改造，自定义通信库 `@opensumi/rpc` **@yantze** **@bytemain**
-- [ ] WebSocket 多通道改造，优化通信性能 **@pipiiiiii**
 
 ## OpenSumi Design
 
@@ -51,10 +48,6 @@ P0 优先级为2023年一定实现功能需求、P1、P2、P3优先级依次递�
 - [ ] 插件市场发布 **@jinboker**
 - [ ] 插件研发相关工具链支持 **@jinboker**
 - [ ] 内置部分 OpenSumi 插件，由官方维护 **@Ricbet**
-
-## 架构
-
-- [ ] 合并冗余模块，精简包结构，移除部分模块里的兼容性实现
 
 ## 依赖升级
 
