@@ -37,7 +37,7 @@
 ## 架构改进
 
 - [ ] Node PTY (终端) 多进程改造 **@erha19**
-  1. #1125
+  1. 简化 Terminal 相关逻辑 ID，移除多余拼接逻辑 [#1125](https://github.com/opensumi/core/issues/1125)
   2. 支持 Electron 环境下终端保活能力
 - [ ] FileSystem Watcher 多进程改造 **@pipiiiiii** **@life2015**
 - [ ] 通信链路改造，自定义通信库 `@opensumi/rpc` **@yantze** **@bytemain**
