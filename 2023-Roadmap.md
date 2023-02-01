@@ -63,7 +63,7 @@
 
 ## 依赖升级
 
-- [ ] React 18 升级 **@Ricbet**
+- [ ] React 18 升级 **@Aaaaash** **@Ricbet**
 
 ## 文档
 
