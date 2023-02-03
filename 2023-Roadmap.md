@@ -76,3 +76,4 @@
 ## 文档
 
 - [ ] 💪 新增自定义视图完整文档及案例
+  - [ ] 自定义 OpenSumi 视图内容文档 [#83](https://github.com/opensumi/docs/issues/83)
