@@ -47,10 +47,10 @@
 
 ## Electron
 
-- [ ] Node 多进程改造 **@yantze**
+- [ ] Node 多进程改造 **@yantze** [#2241](https://github.com/opensumi/core/issues/2241)
 - [ ] 移除对 `isElectronRenderer` 的判断 **@bytemain**
-- [ ] Electron 原生弹窗支持 **@yantze**
-- [ ] `ElectronEnv` 改造 **@yantze**
+- [ ] Electron 原生弹窗支持 **@yantze** [#2242](https://github.com/opensumi/core/issues/2242)
+- [ ] `ElectronEnv` 改造 **@yantze** [#2243](https://github.com/opensumi/core/issues/2243)
 
 ## OpenSumi Design
 
