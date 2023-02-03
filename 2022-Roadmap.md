@@ -63,8 +63,8 @@ P0 优先级为2021年一定实现功能需求、P1、P2、P3优先级依次递�
 
 ## 插件市场
 
-- [ ] OpenSumi 的插件市场建设。 @jinboker
-- [ ] 插件研发相关工具链支持 @jinboker
+- [x] OpenSumi 的插件市场建设。 @jinboker
+- [x] 插件研发相关工具链支持 @jinboker
 
 ## 工程化
 
