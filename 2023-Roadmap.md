@@ -34,6 +34,7 @@
 
 - [ ] 建设 IDE 组件库 `@opensumi/ide-components` **@Ricbet**
 - [ ] 完善 `@opensumi/ide-components` 组件库文档
+- [ ] 统一规范化弹窗交互行为
 
 ## 架构改进
 
