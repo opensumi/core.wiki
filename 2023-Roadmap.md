@@ -56,7 +56,12 @@
 
 - [ ] Git SCM 体验升级 **@Ricbet**
 - [ ] 调试配置 UI 化 **@Ricbet**
-- [ ] 3-way Merge Editor 体验升级（如: 支持撤销回退） **@Ricbet**
+  - [ ] 结合语言调试插件的配置项
+- [ ] 3-way Merge Editor 体验升级 **@Ricbet**
+  - [ ] 支持撤销和回退
+  - [ ] 一键合并
+  - [ ] 上/下冲突项
+  - [ ] reset
 - [ ] 去 Git 化的 LocalHistory 支持。**@Ricbet**
   - [ ] 提供本地化的代码历史存储，不依赖 git 插件，解决一些 git reset 等误操作行为导致的代码丢失问题
   - [ ] 解决未保存的代码刷新后撤销堆栈内容丢失的问题 
