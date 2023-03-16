@@ -53,11 +53,13 @@
 - [ ] Electron 原生弹窗支持 **@yantze** [#2242](https://github.com/opensumi/core/issues/2242)
 - [ ] `ElectronEnv` 改造 **@yantze** [#2243](https://github.com/opensumi/core/issues/2243)
 
-## OpenSumi Design
+## OpenSumi Design **@Ricbet**
 
 - [ ] Git SCM 体验升级 **@Ricbet**
 - [ ] 调试配置 UI 化 **@Ricbet**
   - [ ] 结合语言调试插件的配置项
+- [ ] 调试面板体验升级
+  - [ ] 断点面板支持树视图
 - [ ] 3-way Merge Editor 体验升级 **@Ricbet**
   - [ ] 支持撤销和回退
   - [ ] 一键合并
