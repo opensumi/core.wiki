@@ -11,6 +11,19 @@ We added a new Provider in `ElectronBasicModule`: ElectronHeaderService, which a
 
 ![image](https://user-images.githubusercontent.com/13938334/202355419-2a720fbe-bc0a-45e8-924b-50a4b8645c29.png)
 
+The `registerColor` function's parameter changed:
+
+```ts
+import { registerColor, Color } from '@opensumi/ide-theme/lib';
+
+/* default button */
+export const defaultButtonForeground = registerColor(
+  'xxxx',
+  { dark: '#D7DBDE', light: '#4D4D4D', hcDark: Color.black, hcLight: Color.white },
+  localize('xxxx', 'Danger Ghost Button Foreground color.')
+);
+```
+
 
 ## v2.20.9
 
