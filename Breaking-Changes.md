@@ -1,11 +1,9 @@
 
 For some reason, in `v2.x.y` there may also be a Break Change in the `x` bit.
 
-## v2.22.0
-```diff
-- import { ClientApp } from '@opensumi/ide-core-browser';
-+ import { ClientApp } from '@opensumi/ide-core-browser/lib/bootstrap/app';
-```
+## v2.22.0 And Later
+
+Please see our [CHANGELOG.md](https://github.com/opensumi/core/blob/main/CHANGELOG.md)
 
 ## v2.21.0
 
