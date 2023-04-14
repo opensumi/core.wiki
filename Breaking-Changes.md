@@ -1,7 +1,12 @@
 
 For some reason, in `v2.x.y` there may also be a Break Change in the `x` bit.
-
-## v2.22.0 And Later
+## v2.24.0
+#### Changed the path of `ExplorerOpenedEditorViewId`
+```diff
+-  import { ExplorerOpenedEditorViewId } from '@opensumi/ide-opened-editor/lib/browser/opened-editor.contribution'
++  import { ExplorerOpenedEditorViewId } from '@opensumi/ide-opened-editor'
+```
+## v2.22.0 
 
 Please see our [CHANGELOG.md](https://github.com/opensumi/core/blob/main/CHANGELOG.md)
 
