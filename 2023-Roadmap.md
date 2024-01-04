@@ -20,7 +20,7 @@
 
 ## VS Code 标准 API 适配
 
-- [ ] 💪 VS Code 1.69.0 API 适配
+- [x] 💪 VS Code 1.69.0 API 适配
 - [ ] VS Code 1.74.0 API 适配
 
 ## 布局
@@ -49,22 +49,22 @@
 ## Electron
 
 - [ ] Node 多进程改造 **@yantze** [#2241](https://github.com/opensumi/core/issues/2241)
-- [ ] 🏃 移除对 `isElectronRenderer` 的判断 **@bytemain**
+- [x] 🏃 移除对 `isElectronRenderer` 的判断 **@bytemain**
 - [ ] Electron 原生弹窗支持 **@yantze** [#2242](https://github.com/opensumi/core/issues/2242)
 - [ ] `ElectronEnv` 改造 **@yantze** [#2243](https://github.com/opensumi/core/issues/2243)
 
 ## OpenSumi Design **@Ricbet**
 
 - [ ] Git SCM 体验升级 **@Ricbet**
-- [ ] 🏃 调试配置 UI 化 **@Ricbet**
-  - [ ] 🏃 结合语言调试插件的配置项
-- [ ] 🏃 调试面板体验升级
-  - [ ] 🏃 断点面板支持树视图
-- [ ] 🏃 3-way Merge Editor 体验升级 **@Ricbet**
-  - [ ] 支持撤销和回退
-  - [ ] 一键合并
-  - [ ] 上/下冲突项
-  - [ ] reset
+- [x] 🏃 调试配置 UI 化 **@Ricbet**
+  - [x] 🏃 结合语言调试插件的配置项
+- [x] 🏃 调试面板体验升级
+  - [x] 🏃 断点面板支持树视图
+- [x] 🏃 3-way Merge Editor 体验升级 **@Ricbet**
+  - [x] 支持撤销和回退
+  - [x] 一键合并
+  - [x] 上/下冲突项
+  - [x] 重置修改
 - [ ] 去 Git 化的 LocalHistory 支持。**@Ricbet**
   - [ ] 提供本地化的代码历史存储，不依赖 git 插件，解决一些 git reset 等误操作行为导致的代码丢失问题
   - [ ] 解决未保存的代码刷新后撤销堆栈内容丢失的问题 
@@ -72,14 +72,14 @@
 
 ## 插件市场
 
-- [ ] 插件市场发布 **@bk1012**
-- [ ] 插件研发相关工具链支持 **@bk1012**
+- [x] 插件市场发布 **@bk1012**
+- [x] 插件研发相关工具链支持 **@bk1012** **@erha19**
 - [ ] 内置部分 OpenSumi 插件，由官方维护 **@Ricbet**
 - [ ] 统一的插件研发组件库 **@bk1012**
 
 ## 依赖升级
 
-- [ ] React 18 升级 **@Aaaaash** **@Ricbet**
+- [x] React 18 升级 **@Aaaaash** **@Ricbet** **@erha19**
 
 ## 文档
 
