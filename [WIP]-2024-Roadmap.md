@@ -27,6 +27,10 @@
 - [ ] 🏃 IDE Agent 扩展
 - [ ] 🏃 OpenSumi Design
 
+### 基础依赖升级
+
+- [ ] 🏃 React 18 升级，移除 mobx 依赖
+
 ### 性能优化
 - [ ] 🏃 去除 jsonrpc 协议，使用 fury 压缩后的二进制方式协议提高 IDE 通信性能
 
