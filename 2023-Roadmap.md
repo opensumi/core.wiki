@@ -25,22 +25,22 @@
 
 ## 布局
 
-- [ ] 自定义视图能力升级，优化布局性能 **@erha19**
-  - [ ] 支持 Tab API，同构渲染
-  - [ ] 优化界面拖拽性能，让页面渲染更顺畅
-  - [ ] 针对视图全面的定制文档
+- [ ] ~~自定义视图能力升级，优化布局性能 **@erha19**~~
+  - [ ] ~~支持 Tab API，同构渲染~~
+  - [ ] ~~优化界面拖拽性能，让页面渲染更顺畅~~
+  - [ ] ~~针对视图全面的定制文档~~
 
 ## 组件
 
-- [ ] 建设 IDE 组件库 `@opensumi/ide-components` **@Ricbet**
-- [ ] 完善 `@opensumi/ide-components` 组件库文档
-- [ ] 统一规范化弹窗交互行为
+- [ ] ~~建设 IDE 组件库 `@opensumi/ide-components` **@Ricbet**~~
+- [ ] ~~完善 `@opensumi/ide-components` 组件库文档~~
+- [ ] ~~统一规范化弹窗交互行为~~
 
 ## 架构改进
 
-- [ ] Node PTY (终端) 多进程改造 **@erha19**
-  - [ ] 简化 Terminal 相关逻辑 ID，移除多余拼接逻辑 [#1125](https://github.com/opensumi/core/issues/1125)
-  - [ ] 支持 Electron 环境下终端保活能力
+- [ ] ~~Node PTY (终端) 多进程改造 **@erha19**~~
+  - [ ] ~~简化 Terminal 相关逻辑 ID，移除多余拼接逻辑 [#1125](https://github.com/opensumi/core/issues/1125)~~
+  - [ ] ~~支持 Electron 环境下终端保活能力~~
 - [ ] FileSystem Watcher 多进程改造 **@pipiiiiii** **@life2015**
 - [ ] 通信链路改造，自定义通信库 `@opensumi/rpc` **@yantze** **@bytemain**
 - [ ] WebSocket 多通道改造，优化通信性能 **@pipiiiiii**
@@ -55,7 +55,7 @@
 
 ## OpenSumi Design **@Ricbet**
 
-- [ ] Git SCM 体验升级 **@Ricbet**
+- [ ] ~~Git SCM 体验升级 **@Ricbet**~~
 - [x] 🏃 调试配置 UI 化 **@Ricbet**
   - [x] 🏃 结合语言调试插件的配置项
 - [x] 🏃 调试面板体验升级
@@ -65,17 +65,17 @@
   - [x] 一键合并
   - [x] 上/下冲突项
   - [x] 重置修改
-- [ ] 去 Git 化的 LocalHistory 支持。**@Ricbet**
-  - [ ] 提供本地化的代码历史存储，不依赖 git 插件，解决一些 git reset 等误操作行为导致的代码丢失问题
-  - [ ] 解决未保存的代码刷新后撤销堆栈内容丢失的问题 
-- [ ] 🚀 Terminal UI 增强 **@life2015**
+- [ ] ~~去 Git 化的 LocalHistory 支持。**@Ricbet**~~
+  - [ ] ~~提供本地化的代码历史存储，不依赖 git 插件，解决一些 git reset 等误操作行为导致的代码丢失问题~~
+  - [ ] ~~解决未保存的代码刷新后撤销堆栈内容丢失的问题~~ 
+- [ ] ~~🚀 Terminal UI 增强 **@life2015**~~
 
 ## 插件市场
 
 - [x] 插件市场发布 **@bk1012**
 - [x] 插件研发相关工具链支持 **@bk1012** **@erha19**
-- [ ] 内置部分 OpenSumi 插件，由官方维护 **@Ricbet**
-- [ ] 统一的插件研发组件库 **@bk1012**
+- [x] 内置部分 OpenSumi 插件，由官方维护 **@Ricbet**
+- [ ] ~~统一的插件研发组件库 **@bk1012**~~
 
 ## 依赖升级
 
