@@ -30,6 +30,8 @@
 ### 基础依赖升级
 
 - [ ] 🏃 React 18 升级，移除 mobx 依赖
+- [ ] 🏃 monaco 升级至 0.45
+- [ ] 💪 webpack 4 升级至 5
 
 ### 性能优化
 - [ ] 🏃 去除 jsonrpc 协议，使用 fury 压缩后的二进制方式协议提高 IDE 通信性能
@@ -39,12 +41,12 @@
 - [ ] 💪 插件市场由阿里云迁移至支付宝小程序云，提供更稳定的服务
 
 ### 架构改进
-- [ ] 💪 ElectronEnv 改造，减低复杂度
 - [ ] 💪 自定义视图能力升级
 - [ ] 💪 Node 多进程改造 @mmhunter
 - [ ] 💪 Electron 原生弹窗支持 [#2242](https://github.com/opensumi/core/issues/2242)
 
 ## 文档
 
+- [ ] 💪 AI Native IDE 模块集成文档
 - [ ] 💪 新增自定义视图完整文档及案例
   - [ ] 自定义 OpenSumi 视图内容文档 [#83](https://github.com/opensumi/docs/issues/83)
