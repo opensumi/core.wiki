@@ -41,3 +41,10 @@
 ### 架构改进
 - [ ] 💪 ElectronEnv 改造，减低复杂度
 - [ ] 💪 自定义视图能力升级
+- [ ] 💪 Node 多进程改造 @mmhunter
+- [ ] 💪 Electron 原生弹窗支持 [#2242](https://github.com/opensumi/core/issues/2242)
+
+## 文档
+
+- [ ] 💪 新增自定义视图完整文档及案例
+  - [ ] 自定义 OpenSumi 视图内容文档 [#83](https://github.com/opensumi/docs/issues/83)
