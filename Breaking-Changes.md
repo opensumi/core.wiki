@@ -1,5 +1,12 @@
 
 For some reason, in `v2.x.y` there may also be a Break Change in the `x` bit.
+
+## v3.0
+
+由于循环依赖 原来从 @opensumi/ide-comments 里引入的 toRange 要换成 positionToRange.
+
+同时 positionToRange 要从 @opensumi/ide-monaco 里引入了。
+
 ## v2.24.0
 #### Changed the path of `ExplorerOpenedEditorViewId`
 ```diff
