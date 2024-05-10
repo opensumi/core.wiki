@@ -3,13 +3,21 @@ For some reason, in `v2.x.y` there may also be a Break Change in the `x` bit.
 
 ## v3.0
 
+### component
+
+#### Popover
+
+如果你使用了 OpenSumi 的 Popover 组件，我们优化了一下该组件的参数。
+
+仅需传入一个 className 即可。
+
 ### monaco 相关
 
 由于循环依赖 原来从 @opensumi/ide-comments 里引入的 toRange 要换成 positionToRange.
 
 同时 positionToRange 要从 @opensumi/ide-monaco 里引入了。
 
-## connection 相关
+### connection 相关
 
 3.0 已经移除了对 vscode-jsonrpc 的依赖，如果你仍在使用并遇到以下报错：
 ```
