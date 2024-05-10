@@ -3,9 +3,21 @@ For some reason, in `v2.x.y` there may also be a Break Change in the `x` bit.
 
 ## v3.0
 
+### monaco 相关
+
 由于循环依赖 原来从 @opensumi/ide-comments 里引入的 toRange 要换成 positionToRange.
 
 同时 positionToRange 要从 @opensumi/ide-monaco 里引入了。
+
+## connection 相关
+
+3.0 已经移除了对 vscode-jsonrpc 的依赖，如果你仍在使用并遇到以下报错：
+```
+Uncaught (in promise) Error: No runtime abstraction layer installed
+  at RAL (xxx.js:xx:x)
+```
+
+请在你的前端代码顶部加入一句 `import '@opensumi/vscode-jsonrpc/lib/node/main';`
 
 ## v2.24.0
 #### Changed the path of `ExplorerOpenedEditorViewId`
