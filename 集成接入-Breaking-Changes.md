@@ -1,6 +1,6 @@
-## 3.x
+## > 3.x
 
-`3.x` 版本的 OpenSumi ChangeLog 请参考：https://github.com/opensumi/core/blob/main/CHANGELOG.md
+`> 3.x` 版本的 Breaking Changes 请参考：https://github.com/opensumi/core/blob/main/CHANGELOG.md
 
 ---
 
