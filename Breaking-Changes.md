@@ -1,6 +1,18 @@
 
 For some reason, in `v2.x.y` there may also be a Break Change in the `x` bit.
 
+## v3.5
+
+### terminal
+
+- 删除了 xterm 依赖
+- 引用了新的 @xterm/xterm 依赖
+
+### 关于 tiktoken_bg.wasm 构建报错问题
+
+- 需要在集成方的 webpack 中添加 `experiments: { asyncWebAssembly: true }` 配置
+
+
 ## v3.0
 
 ### component
