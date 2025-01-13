@@ -15,6 +15,8 @@
 - [ ] 🏃 Composer
 - [ ] 🏃 AI Shell
 - [ ] 🏃 Agent(基于MCP)
+- [ ] 🏃 sumi extension api（AI 插件融合模式）
+- [ ] 🏃 每个季度产出业界 AI 插件/IDE 采纳率报告
 
 ### 基础依赖升级
 
