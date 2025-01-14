@@ -13,10 +13,12 @@
 - [ ] 🏃 Code Edits（智能改写、上下行补全、下一次补全预测、跨文件改写）
 - [ ] 🏃 Inline Chat
 - [ ] 🏃 Composer
-- [ ] 🏃 AI Shell
-- [ ] 🏃 Agent(基于MCP)
+- [ ] 🏃 AI Terminal
+- [ ] 🏃 Agent （支持 MCP 协议）
 - [ ] 🏃 AI 插件融合模式
 - [ ] 🏃 AI 插件/IDE 赛马报告
+- [ ] 🏃 AI 自动化调试能力（Auto Run，Auto Debug）
+- [ ] 🏃 AI 文件自动索引能力
 
 ### 基础依赖升级
 
@@ -27,6 +29,7 @@
 
 - [ ] 💪 复杂计算（例如 Terminal Linker、Editor Tree Sitter ）迁移至 worker
 - [ ] 💪 渲染性能优化（css）
+- [ ] 💪 Python 调试体验优化
 
 ### 架构改进
 - [ ] 💪 自定义视图能力升级
@@ -36,4 +39,4 @@
 
 - [ ] 💪 AI Native IDE 模块集成文档
 - [ ] 💪 新增自定义视图完整文档及案例
-  - [ ] 自定义 OpenSumi 视图内容文档 [#83](https://github.com/opensumi/docs/issues/83)
+- [ ] 自定义 OpenSumi 视图内容文档 [#83](https://github.com/opensumi/docs/issues/83)
