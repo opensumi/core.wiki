@@ -23,7 +23,7 @@
 ### 基础依赖升级
 
 - [ ] 🏃 monaco 版本不落后三个月
-- [ ] 💪 VS Code 核心插件 API（排除 Chat、Notebook）和内置插件版本不落后三个月
+- [ ] 💪 VS Code 核心插件 API（排除 Chat、Notebook）和内置插件版本不落后一个月
 
 ### 性能优化
 
