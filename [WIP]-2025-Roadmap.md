@@ -19,6 +19,7 @@
 - [ ] 🏃 AI 插件/IDE 赛马报告
 - [ ] 🏃 AI 自动化调试能力（Auto Run，Auto Debug）
 - [ ] 🏃 AI 文件自动索引能力
+- [ ] 🏃 LLM Providers
 
 ### 基础依赖升级
 
