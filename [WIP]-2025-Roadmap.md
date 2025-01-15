@@ -32,6 +32,7 @@
 - [ ] 💪 渲染性能优化（css）@qingyi
 - [ ] 💪 Python 调试体验优化 @kuiwu
 - [ ] 优化前端渲染流程，提高加载速度 @kuiwu
+- [ ] 💪 Node 多进程改造 @kengtou
 
 ## 文档
 
