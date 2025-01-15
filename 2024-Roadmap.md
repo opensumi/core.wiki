@@ -18,27 +18,27 @@
 
 ### AI Native IDE Framework
 大模型重构 IDE 能力，提高研发体验及 IDE 产品体验，涉及 IDE 能力包括：
-- [ ] 🏃 代码补全
-- [ ] 🏃 重构/代码优化等 inline chat 能力
-- [ ] 🏃 运行/调试/测试
-- [ ] 🏃 终端/问题诊断
+- [x] 🏃 代码补全
+- [x] 🏃 重构/代码优化等 inline chat 能力
+- [x] 🏃 运行/调试/测试
+- [x] 🏃 终端/问题诊断
 - [ ] 🏃 搜索
-- [ ] 🏃 IDE 设置/命令
-- [ ] 🏃 IDE Agent 扩展
-- [ ] 🏃 OpenSumi Design
+- [x] 🏃 IDE 设置/命令 
+- [x] 🏃 IDE Agent 扩展
+- [x] 🏃 OpenSumi Design
 
 ### 基础依赖升级
 
-- [ ] 🏃 React 18 升级，移除 mobx 依赖
-- [ ] 🏃 monaco 升级至 0.45
-- [ ] 💪 webpack 4 升级至 5
+- [x] 🏃 React 18 升级，移除 mobx 依赖
+- [x] 🏃 monaco 升级至 0.45
+- [x] 💪 webpack 4 升级至 5
 
 ### 性能优化
-- [ ] 🏃 去除 jsonrpc 协议，使用 fury 压缩后的二进制方式协议提高 IDE 通信性能
+- [x] 🏃 去除 jsonrpc 协议，使用 fury 压缩后的二进制方式协议提高 IDE 通信性能
 
 ### 插件体系
-- [ ] 💪 VS Code 1.85.0 API 适配
-- [ ] 💪 插件市场由阿里云迁移至支付宝小程序云，提供更稳定的服务
+- [x] 💪 VS Code 1.85.0 API 适配
+- [x] 💪 插件市场由阿里云迁移至支付宝小程序云，提供更稳定的服务
 
 ### 架构改进
 - [ ] 💪 自定义视图能力升级
@@ -47,6 +47,6 @@
 
 ## 文档
 
-- [ ] 💪 AI Native IDE 模块集成文档
+- [x] 💪 AI Native IDE 模块集成文档
 - [ ] 💪 新增自定义视图完整文档及案例
-  - [ ] 自定义 OpenSumi 视图内容文档 [#83](https://github.com/opensumi/docs/issues/83)
+- [ ] 自定义 OpenSumi 视图内容文档 [#83](https://github.com/opensumi/docs/issues/83)
