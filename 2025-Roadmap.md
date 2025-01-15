@@ -31,9 +31,9 @@
 - [ ] 💪 复杂计算（例如 Terminal Linker、Editor Tree Sitter ）迁移至 worker @boke @xunhe
 - [ ] 💪 渲染性能优化（css）@qingyi
 - [ ] 💪 Python 调试体验优化 @kuiwu
-- [ ] 优化前端渲染流程，提高加载速度 @kuiwu
-- [ ] 💪 Node 多进程改造 @kengtou
+- [ ] 优化前端渲染流程，提高加载速度 @erha19
+- [ ] 💪 Node 多进程改造 @MMhunter
 
 ## 文档
 
-- [ ] 💪 新增自定义视图完整文档及案例 @xiaojuan
+- [ ] 💪 新增自定义视图完整文档及案例 @wangxiaojuan
