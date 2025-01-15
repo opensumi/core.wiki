@@ -31,6 +31,7 @@
 - [ ] 💪 复杂计算（例如 Terminal Linker、Editor Tree Sitter ）迁移至 worker
 - [ ] 💪 渲染性能优化（css）
 - [ ] 💪 Python 调试体验优化
+- [ ] 优化前端渲染流程，提高加载速度
 
 ### 架构改进
 - [ ] 💪 自定义视图能力升级
