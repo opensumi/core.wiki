@@ -1,5 +1,5 @@
 **Project Management**
-  * [[2024 Roadmap]]
+  * [[2025 Roadmap]]
 
 **Troubleshooting**
   * [Breaking Changes](https://github.com/opensumi/core/wiki/Breaking-Changes)
