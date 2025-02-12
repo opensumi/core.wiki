@@ -10,21 +10,18 @@
 
 ### OpenSumi AI
 
-- [ ] 🏃 Code Edits（智能改写、上下行补全、下一次补全预测、跨文件改写）@ensorrow @Ricbet
+- [ ] 🏃 Code Edits（智能改写、上下行补全、下一次补全预测、跨文件改写）@erha19 @Ricbet
 - [ ] 🏃 Inline Chat @erha19 @Ricbet
-- [ ] 🏃 Composer @erha19 @winjo
-- [ ] 🏃 AI Terminal @ensorrow @winjo
-- [ ] 🏃 Agent （支持 MCP 协议）@erha19 @life2015
+- [ ] 🏃 Composer & Agent （支持 MCP 协议）@life2015 @ensorrow @Aaaaash
+- [ ] 🏃 AI Terminal @ensorrow
 - [ ] 🏃 AI 插件融合模式 @ensorrow @winjo
-- [ ] 🏃 AI 插件/IDE 赛马/评测报告 @ensorrow @winjo
 - [ ] 🏃 AI 自动化调试能力（Auto Run，Auto Debug）@erha19 @winjo
-- [ ] 🏃 AI 下一个编辑文件的预测能力 @erha19
-- [ ] 🏃 LLM Providers，简化模型接入流程 @life2015 @erha19
+- [ ] 🏃 LLM Providers，简化模型接入流程 @life2015 @ensorrow @Aaaaash
 
 ### 基础依赖升级
 
 - [ ] 🏃 monaco 版本不落后三个月 @Ricbet @Aaaaash
-- [ ] 💪 VS Code 核心插件 API（排除 Chat、Notebook）和内置插件版本不落后一个月 @winjo
+- [ ] 💪 VS Code 核心插件 API（排除 Chat、Notebook）和内置插件版本不落后一个月 @boke
 
 ### 性能优化
 
