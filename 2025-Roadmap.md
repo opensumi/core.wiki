@@ -16,7 +16,7 @@
 - [ ] 🏃 AI Terminal @ensorrow
 - [ ] 🏃 AI 插件融合模式 @ensorrow @winjo
 - [ ] 🏃 AI 自动化调试能力（Auto Run，Auto Debug）@erha19 @winjo
-- [ ] 🏃 LLM Providers，简化模型接入流程 @life2015 @ensorrow @Aaaaash
+- [x] 🏃 LLM Providers，简化模型接入流程 @life2015 @ensorrow @Aaaaash
 
 ### 基础依赖升级
 
