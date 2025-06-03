@@ -4,7 +4,7 @@ For some reason, in `v2.x.y` there may also be a Break Change in the `x` bit.
 ## v3.10
 
 - 修改了三个 Tabbar 位置的名称，使用更语义化的 view、extendView、panel 代替原来的 left、right、bottom，请在引用 SlotLocation 的位置修改
-- layout 相关命令，如 `main-layout.left-panel.toggle` 等也将在下个版本废弃，改为对应的 `main-layout.view.toggle` 等更语义化的版本
+- layout 相关命令，统一移动到了 `@opensumi/ide-main-layout/lib/browser/command` 路径下，使用旧 tab 位置的 command，如 `main-layout.left-panel.toggle` 等也将在下个版本废弃，改为对应的 `main-layout.view.toggle` 等更语义化的版本
 - 注册 slotRenderer 时增加了 `TabbarBehaviorConfig`，声明该 Renderer 的一些行为，如是否支持完全展开等
 
 ## v3.5
